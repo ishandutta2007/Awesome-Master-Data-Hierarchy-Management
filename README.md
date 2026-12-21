@@ -73,22 +73,22 @@ The global Master Data Management (MDM) market is estimated at **$18.2B–$27.2B
 
 ## 💻 Open-Source GitHub Projects
 
-- **[UnoPim](https://github.com/unopim/unopim)** <a href="https://github.com/unopim/unopim/stargazers"><img src="https://img.shields.io/github/stars/unopim/unopim?style=social&color=white" alt="GitHub stars"/></a>  
+- **[UnoPim](https://github.com/unopim/unopim)** <a href="https://github.com/unopim/unopim/stargazers"><img src="https://img.shields.io/github/stars/unopim/unopim?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source PIM & DAM platform built on Laravel**—featuring AI agents, multi-channel catalog management, and an ecosystem that extends into master data structures. **Best for**: teams wanting a modern Laravel-based PIM/MDM foundation with an active community.
 
-- **[Pimcore (open source)](https://github.com/pimcore/pimcore)** <a href="https://github.com/pimcore/pimcore/stargazers"><img src="https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Pimcore (open source)](https://github.com/pimcore/pimcore)** <a href="https://github.com/pimcore/pimcore/stargazers"><img src="https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-core Data & Experience Management Platform**—combines MDM, PIM, DAM, and CMS in one PHP/Symfony stack. Models hierarchies, relations, and cross-domain links with industry standards (ETIM, GS1), validation rules, consolidation/survivorship, and RBAC with SSO/2FA. **Best for**: organizations wanting multi-domain MDM with hierarchy modeling on an open-core platform with full hosting control.
 
-- **[Akeneo PIM Community Edition](https://github.com/akeneo/pim-community-dev)** <a href="https://github.com/akeneo/pim-community-dev/stargazers"><img src="https://img.shields.io/github/stars/akeneo/pim-community-dev?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Akeneo PIM Community Edition](https://github.com/akeneo/pim-community-dev)** <a href="https://github.com/akeneo/pim-community-dev/stargazers"><img src="https://img.shields.io/github/stars/akeneo/pim-community-dev?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Dedicated open-source Product Information Management (PIM)**—built on PHP/Symfony with category trees, attribute families, and localization workflows. **Best for**: retail and e-commerce teams focused on product catalog hierarchies.
 
-- **[AtroCore](https://github.com/atrocore/atrocore)** <a href="https://github.com/atrocore/atrocore/stargazers"><img src="https://img.shields.io/github/stars/atrocore/atrocore?style=social&color=white" alt="GitHub stars"/></a>  
+- **[AtroCore](https://github.com/atrocore/atrocore)** <a href="https://github.com/atrocore/atrocore/stargazers"><img src="https://img.shields.io/github/stars/atrocore/atrocore?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Metadata-driven open-source business application platform**—provides configurable core structures for MDM, PIM, and DAM with entity relationships and REST APIs. **Best for**: organizations needing a modular, metadata-driven MDM core.
 
-- **[AtroPIM](https://github.com/atrocore/atropim)** <a href="https://github.com/atrocore/atropim/stargazers"><img src="https://img.shields.io/github/stars/atrocore/atropim?style=social&color=white" alt="GitHub stars"/></a>  
+- **[AtroPIM](https://github.com/atrocore/atropim)** <a href="https://github.com/atrocore/atropim/stargazers"><img src="https://img.shields.io/github/stars/atrocore/atropim?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source PIM module built on AtroCore**—adds product hierarchies, classification trees, and channel syndication on top of AtroCore's MDM architecture. **Best for**: teams wanting flexible product hierarchy modeling on a GPLv3 stack.
 
-- **[UnoPim Master Data Management](https://github.com/unopim/master-data-management)** <a href="https://github.com/unopim/master-data-management/stargazers"><img src="https://img.shields.io/github/stars/unopim/master-data-management?style=social&color=white" alt="GitHub stars"/></a>  
+- **[UnoPim Master Data Management](https://github.com/unopim/master-data-management)** <a href="https://github.com/unopim/master-data-management/stargazers"><img src="https://img.shields.io/github/stars/unopim/master-data-management?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source MDM package with dedicated hierarchy management**—turns UnoPim into a hub for governed master data: sites, suppliers, customers, equipment, locations, or any business entity. Features materialized paths for fast subtree reads, allowed parent types, relation types with cardinality, ancestor context rows, cross-system crosswalks with trust priority, merge/unmerge with survivorship, subtree-scoped data access grants, and OAuth2 REST APIs. **Best for**: organizations wanting a dedicated open-source MDM package with materialized-path hierarchies and cross-system crosswalks.
 
 
