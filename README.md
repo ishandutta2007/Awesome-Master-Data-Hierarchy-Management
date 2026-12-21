@@ -1,6 +1,16 @@
-# Awesome-Master-Data-Hierarchy-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Master Data & Hierarchy Management Banner" width="100%" />
+</p>
 
-## Top Master Data & Hierarchy Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌳 Awesome-Master-Data-Hierarchy-Management
+
+## 🧭 Top Master Data & Hierarchy Management Ecosystem
 
 
 
@@ -40,83 +50,46 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global Master Data Management (MDM) market is estimated at **$18.2B–$27.2B in 2025** and projected to reach **$21.6B–$32.0B in 2026** (growing at ~17%–18.6% CAGR), driven by enterprise AI readiness, cloud migrations, and regulatory compliance. The sector is **moderately concentrated** at the enterprise core—dominated by established leaders like Informatica, Oracle, SAP, IBM, Reltio, and Stibo Systems—while **fragmented at the edge** across specialized cloud-native SaaS entrants, vertical solutions, and open-source MDM/PIM hubs.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Product | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limit | Key Capabilities & Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Data Relationship Management](https://www.oracle.com/)** | ~$67.36B annual revenue (FY2026) | ~$150,000+/yr (enterprise NUP/Processor or EDMCS subscription; quote-based) | No self-service DRM trial; Oracle Cloud Free Tier offers 30-day trial with $300 credits + Always Free OCI resources | **Hierarchy management within a version** with shared nodes across hierarchies, node type mapping, and constraints. **Best for**: enterprises needing shared-node hierarchies across multiple business views (Balance Sheet, Line of Business, Geographic, Legal). |
+| **[Informatica MDM](https://www.informatica.com/)** | ~$1.64B annual GAAP revenue | ~$200,000+/yr (consumption-based via IPUs & domains) | No self-service MDM trial; 30-day free trial available for core IDMC integration/ingestion tools | **Hierarchy configuration across entity types** with entity base objects, relationship base objects, and Hierarchy Manager display configuration. **Best for**: enterprises needing configurable hierarchies across multiple entity types within a broader MDM platform. |
+| **[TIBCO EBX](https://www.tibco.com/)** | ~$1B+ standalone est. (part of Cloud Software Group) | ~$180,000+/yr (enterprise quote-based; smaller modular listings ~$400–$500/mo) | No self-service free trial; guided PoC / custom demo via sales | **Dimension-based hierarchy views** supporting irregular hierarchies, Group By hierarchies, and time-based hierarchies. **Best for**: organizations needing flexible hierarchy modeling with irregular levels and time-based dimensions. |
+| **[Stibo Systems STEP](https://www.stibosystems.com/)** | ~$190M+ annual revenue (DKK 1.311B) | ~$300,000+/yr (median enterprise subscription baseline) | No self-service free trial; time-limited guided PoC via sales/partners | **Hierarchical data models with inheritance** (e.g., country → site → complex → building → room) and downstream system integration. **Best for**: organizations needing physical or facility hierarchies with inheritance. |
+| **[Reltio](https://www.reltio.com/)** | ~$185M ARR ($1.7B last standalone valuation; acquired by SAP) | ~$200,000+/yr (consumption-based on record/profile volume) | No full-platform free trial; previously offered Identity 360 free tier (up to 10,000 profiles) | **Named hierarchy versions with temporal validity**, lifecycle activation, structural validation, attribute inheritance with local overrides, and drag-and-drop maintenance. **Best for**: organizations needing temporal hierarchy versions without disrupting live operations. |
+| **[Ataccama ONE](https://www.ataccama.com/)** | ~$60M–$95M+ est. annual revenue ($550M valuation) | ~$90,000–$130,000+/yr (Essential/Pro/Enterprise tiers by named users, objects & DQ rules) | No self-service free trial; custom demo / targeted PoC via sales | **Hierarchy views built on reference-data tables** with automatic synchronization when published tables change. **Best for**: organizations wanting hierarchy views on top of governed reference data. |
+| **[Tamr](https://www.tamr.com/)** | ~$38M+ est. annual revenue ($90M+ total funding) | Custom quote-based (Starter/Advanced/Enterprise tiers by golden record volume; unlimited user seats) | No free trial; 30-minute personalized product demo | **AI-native MDM** using ML, agentic data curation, and rules to create enterprise knowledge graphs. **Best for**: organizations with complex, high-volume interconnected datasets where rules-based MDM is buckling. |
+| **[Semarchy xDM](https://www.semarchy.com/)** | ~$20M–$30M est. annual revenue | ~$10,000–$15,000+/yr (entry-level 50k–100k Golden Records/Base Objects; unlimited users) | 30-day free trial (cloud or on-prem) | **Multi-style, multi-domain, multi-usage** MDM/RDM/governance hub supporting 27 domains including legal hierarchies. **Best for**: organizations wanting hierarchy management alongside RDM and governance in one platform. |
+| **[Profisee](https://www.profisee.com/)** | ~$19M–$28M est. annual revenue | Custom quote-based (scales by record volume/domains; mid-market alternative below $200k/yr) | No free trial or free tier; custom demo / PoC via sales | **MDM with Microsoft Purview integration** via FastApp portal, enforcing Purview ownership and sensitivity classifications. **Best for**: Microsoft-centric organizations wanting MDM with Purview governance integration. |
+| **[Pimcore](https://www.pimcore.com/)** | ~$8M–$12M est. ARR | €8,400/yr (Professional), €25,200/yr (Enterprise), €34,200/yr (PaaS) | Community Edition €0 forever (for <€/$5M annual revenue, non-prod, or academic/non-profit) | **Multi-domain MDM with hierarchy and relation modeling**, industry standards (ETIM, GS1), and unified validation/approval workflows. **Best for**: organizations wanting MDM with PIM/DAM on one open-core platform. |
 
 
 
-- **[Reltio](https://www.reltio.com/)**  
+## 💻 Open-Source GitHub Projects
 
-  **Advanced hierarchy management with attribute inheritance**—the most complete commercial hierarchy feature set surfaced . **Named hierarchy versions with temporal validity**: maintain current, future, and historical hierarchy versions with defined validity periods . **Lifecycle management and activation**: manage versions over time and activate the appropriate structure based on business timelines—preparing changes without disrupting current operations . **Structural validation**: apply hierarchy rules to prevent invalid changes from reaching downstream consumers, with notifications about issues . **Attribute inheritance and overrides**: apply common attribute values through hierarchy levels while allowing local overrides for individual nodes or branches . **Simplified maintenance**: drag-and-drop node move, sibling ordering, hierarchy cloning, and copying a node to another parent within the hierarchy . **Best for**: organizations needing temporal hierarchy versions and governed structural changes without disrupting live operations.
+- **[UnoPim](https://github.com/unopim/unopim)** <a href="https://github.com/unopim/unopim/stargazers"><img src="https://img.shields.io/github/stars/unopim/unopim?style=social&color=white" alt="GitHub stars"/></a>  
+  **Open-source PIM & DAM platform built on Laravel**—featuring AI agents, multi-channel catalog management, and an ecosystem that extends into master data structures. **Best for**: teams wanting a modern Laravel-based PIM/MDM foundation with an active community.
 
+- **[Pimcore (open source)](https://github.com/pimcore/pimcore)** <a href="https://github.com/pimcore/pimcore/stargazers"><img src="https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white" alt="GitHub stars"/></a>  
+  **Open-core Data & Experience Management Platform**—combines MDM, PIM, DAM, and CMS in one PHP/Symfony stack. Models hierarchies, relations, and cross-domain links with industry standards (ETIM, GS1), validation rules, consolidation/survivorship, and RBAC with SSO/2FA. **Best for**: organizations wanting multi-domain MDM with hierarchy modeling on an open-core platform with full hosting control.
 
+- **[Akeneo PIM Community Edition](https://github.com/akeneo/pim-community-dev)** <a href="https://github.com/akeneo/pim-community-dev/stargazers"><img src="https://img.shields.io/github/stars/akeneo/pim-community-dev?style=social&color=white" alt="GitHub stars"/></a>  
+  **Dedicated open-source Product Information Management (PIM)**—built on PHP/Symfony with category trees, attribute families, and localization workflows. **Best for**: retail and e-commerce teams focused on product catalog hierarchies.
 
-- **[Oracle Data Relationship Management](https://www.oracle.com/)**  
+- **[AtroCore](https://github.com/atrocore/atrocore)** <a href="https://github.com/atrocore/atrocore/stargazers"><img src="https://img.shields.io/github/stars/atrocore/atrocore?style=social&color=white" alt="GitHub stars"/></a>  
+  **Metadata-driven open-source business application platform**—provides configurable core structures for MDM, PIM, and DAM with entity relationships and REST APIs. **Best for**: organizations needing a modular, metadata-driven MDM core.
 
-  **Hierarchy management within a version**—a version can contain one or more hierarchies representing business views, reporting structures, or collections of related items . **Shared nodes across hierarchies**: a node can exist in multiple hierarchies and always has the same descendants in every hierarchy to ensure synchronization; it can have the same or different parents in each hierarchy . **Hierarchy properties**: default display properties, default match-by property for synchronization, shared-node enablement, node type mapping, hierarchy sort order, and user-specific sort order . **Hierarchy constraints**: limit available hierarchies and nodes for visualization and selection when updating node-type property values . **Best for**: enterprises needing shared-node hierarchies across multiple business views (Balance Sheet, Line of Business, Geographic, Legal, Management Summary).
+- **[AtroPIM](https://github.com/atrocore/atropim)** <a href="https://github.com/atrocore/atropim/stargazers"><img src="https://img.shields.io/github/stars/atrocore/atropim?style=social&color=white" alt="GitHub stars"/></a>  
+  **Open-source PIM module built on AtroCore**—adds product hierarchies, classification trees, and channel syndication on top of AtroCore's MDM architecture. **Best for**: teams wanting flexible product hierarchy modeling on a GPLv3 stack.
 
-
-
-- **[Semarchy xDM](https://www.semarchy.com/)**  
-
-  **Hierarchy management within an integrated MDM/RDM/data governance hub**—supports 27 domains including hierarchies . **Multi-style, multi-domain, multi-usage**—the same data model supports multiple implementation styles concurrently . **Legal hierarchy management**: xDM for Parties centers on the Legal Entity, with hierarchies and legal structure managed as critical business processes . **Best for**: organizations wanting hierarchy management alongside reference data management and governance in one platform.
-
-
-
-- **[Stibo Systems STEP](https://www.stibosystems.com/)**  
-
-  **Hierarchical data models with inheritance**—a global manufacturer created a facility hierarchy (country → site → complex → building → room) that mirrors physical structure and allows data inheritance through the hierarchy . **QR codes per room** link directly to maintenance ticket systems; facility data feeds multiple systems . **Best for**: organizations needing physical or facility hierarchies with inheritance and downstream system integration.
-
-
-
-- **[Informatica MDM](https://www.informatica.com/)**  
-
-  **Hierarchy configuration across entity types**—hierarchies show relationships between records within the same entity base object or across different entity base objects . **Setup workflow**: create entity base objects, entity types (product group, product), relationship base objects, hierarchy configuration, hierarchy profile, and packages . **Hierarchy Manager display configuration**: entity object labels, tooltips, entity lists, relationship lists, search fields, entity details, and relationship details per entity/relationship type . **Best for**: enterprises needing configurable hierarchies across multiple entity types within a broader MDM platform.
-
-
-
-- **[TIBCO EBX](https://www.tibco.com/)**  
-
-  **Dimension-based hierarchy views**—dimensions can have many intermediate levels; members at the lowest level are leaf members . **Hierarchy types**: **irregular hierarchies** (members skip one level—e.g., some countries have no state but all have cities), **Group By hierarchies** (defined using columns in the same table—Brand, Segment, Type, Packaging in any order), and **time-based hierarchies** (using date fields) . **Configuration**: hierarchical view mode, dimension levels, labels, filters, sort options, skip-level permission, orphan and root node display . **Best for**: organizations needing flexible hierarchy modeling with irregular levels and time-based dimensions.
-
-
-
-- **[Ataccama ONE](https://www.ataccama.com/)**  
-
-  **Hierarchy views built on reference-data tables**—visualize and manage hierarchical relationships for reporting, standardization, and organizational structures . **Common use cases**: organizational structures (reporting relationships, department hierarchies), geographic hierarchies (regions to cities), product classifications (class of business, chart of accounts), regulatory reporting . **How it works**: hierarchies are built on existing relationships between reference data tables—each level corresponds to a table connected to the preceding level via attributes; multiple views can use the same tables; navigation to source tables for editing . **Data changes**: automatic synchronization when published tables change; orphaned nodes appear if a root record is deleted . **Best for**: organizations wanting hierarchy views on top of governed reference data—accepting proprietary licensing with no open-source edition.
-
-
-
-- **[Tamr](https://www.tamr.com/)**  
-
-  **AI-native MDM for complex relationship and hierarchy management**—designed for tech and telecom companies managing intertwined webs of interconnected information . **How it works**: match and cluster data at different levels based on business-defined criteria; unify duplicate records and assign unique identifiers; connect entities in real time using AI/ML models, agentic data curation, and rules to create **enterprise knowledge graphs**; enrich with third-party sources; verify matches and update hierarchy structures . **Best for**: organizations with complex, high-volume interconnected datasets where rules-based MDM is buckling.
-
-
-
-- **[Profisee](https://www.profisee.com/)**  
-
-  **MDM with Microsoft Purview integration**—data stewards and business users access Profisee MDM assets (instances, entities, attributes) through the FastApp portal . **Data modeling**: core is the underlying data model representing master data definitions—identify source elements, enrich with third-party sources, establish ownership and permissions . **Governance integration**: Purview unified catalog, dictionaries, and glossaries inform which elements belong in the master data model; ownership and sensitivity classifications from Purview can be enforced within MDM . **Best for**: Microsoft-centric organizations wanting MDM with Purview governance integration.
-
-
-
-- **[Pimcore](https://www.pimcore.com/)**  
-
-  **Multi-domain MDM with hierarchy and relation modeling**—models hierarchies, relations, and cross-domain links that grow with requirements . **Key properties**: **linked, not duplicated**—market and channel-specific information hangs off the same record; **industry standards**—import or model classifications like ETIM or GS1, then extend them per channel; **one set of rules**—validation, responsibilities, and approval workflows apply across domains and channels . **Best for**: organizations wanting MDM with PIM/DAM on one open-core platform—accepting no SOC 2/ISO 27001 certification.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[UnoPim Master Data Management](https://github.com/unopim/master-data-management)**  
-
-  **Open-source MDM package with dedicated hierarchy management**—turns UnoPim into a hub for governed master data: sites, suppliers, customers, equipment, locations, or any business entity . **Hierarchies and relations**: hierarchical entity types form trees (site → department → line → equipment) with **allowed parent types**, stored as **materialized paths** so subtree reads stay fast at volume . **Relation types** link records across entity types with one-to-one or one-to-many cardinality . **Records tree** shows ancestors of other entity types as grey context rows—a record is always seen in its full chain . **Cross-references**: register source systems (ERP, MES, CMMS, CRM) with trust priority; every record keeps external IDs per source system; crosswalk view answers "which golden record is ID X in system Y?" . **Merge, unmerge, and survivorship**: fold duplicates into surviving golden records; survivorship rules decide each field's winning value . **Data access grants**: scope who may view, edit, merge, or approve records down to a subtree of a hierarchy . **REST API**: OAuth2, API ACL, cursor pagination, ETags, Idempotency-Key replay, upsert by source system ID . **Best for**: organizations wanting a dedicated open-source MDM package with materialized-path hierarchies, cross-system crosswalks, and subtree-scoped access.
-
-
-
-- **[Pimcore (open source)](https://github.com/pimcore/pimcore)**  
-
-  **Open-core Data & Experience Management Platform**—combines MDM, PIM, DAM, and CMS in one PHP/Symfony stack . **Hierarchy modeling**: models hierarchies, relations, and cross-domain links; **linked, not duplicated**—one consistent record instead of copies; **industry standards** like ETIM or GS1 can be imported, extended, and distributed per channel . **Data quality**: validation rules, mandatory fields, integrity checks; matching, cleansing, and consolidation to unify records; **consolidation and survivorship** with rules deciding which value wins; conflicts resolved through approval workflows . **Access control**: RBAC down to field level and content level, with SSO and 2FA . **Best for**: organizations wanting multi-domain MDM with hierarchy modeling on an open-core platform with full hosting control.
+- **[UnoPim Master Data Management](https://github.com/unopim/master-data-management)** <a href="https://github.com/unopim/master-data-management/stargazers"><img src="https://img.shields.io/github/stars/unopim/master-data-management?style=social&color=white" alt="GitHub stars"/></a>  
+  **Open-source MDM package with dedicated hierarchy management**—turns UnoPim into a hub for governed master data: sites, suppliers, customers, equipment, locations, or any business entity. Features materialized paths for fast subtree reads, allowed parent types, relation types with cardinality, ancestor context rows, cross-system crosswalks with trust priority, merge/unmerge with survivorship, subtree-scoped data access grants, and OAuth2 REST APIs. **Best for**: organizations wanting a dedicated open-source MDM package with materialized-path hierarchies and cross-system crosswalks.
 
 
 
@@ -176,9 +149,18 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Master-Data-Hierarchy-Management&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Master-Data-Hierarchy-Management&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Master-Data-Hierarchy-Management&type=date&legend=top-left)](https://www.star-history.com#ishandutta2007/Awesome-Master-Data-Hierarchy-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! 🙏 If you found it helpful, please consider **starring** ⭐, **forking** 🍴, and **sharing** 📢 this repository with your network.
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors" alt="Sponsor on GitHub" /></a>
+
 ---
-
-
 
 **Made for data governance leaders, MDM architects, and developers evaluating master data and hierarchy management infrastructure.**  
 
